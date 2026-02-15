@@ -1,0 +1,27 @@
+Beschilderung:
+  Hinweistafel:
+    synonyme:
+      - Hinweistafel
+      - Hinweis-Tafel
+  Verkehrszeichen:
+    synonyme:
+      - Verkehrszeichen
+      - Verkehrsschild
+
+Bauteil:
+  Fenster:
+    synonyme:
+      - Fenster
+      - Dfl-fenst
+  Rollladen:
+    synonyme:
+      - Rollladen
+      - Rolladen
+
+Konstruktion:
+  Bewehrung:
+    synonyme:
+      - Bewehrung
+  Beton:
+    synonyme:
+      - Beton

@@ -1,0 +1,9 @@
+VE:
+  typ: verrechnungseinheit
+  zeitbasiert: true
+
+m2:
+  typ: flaeche
+
+St:
+  typ: stueck

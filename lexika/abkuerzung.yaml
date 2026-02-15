@@ -1,0 +1,11 @@
+Dfl-fenst:
+  expands_to: Doppelfenster
+  klasse: Fenster
+
+Velourbel:
+  expands_to: Velourbelag
+  klasse: Bodenbelag
+
+DN:
+  expands_to: Nennweite
+  klasse: dimension

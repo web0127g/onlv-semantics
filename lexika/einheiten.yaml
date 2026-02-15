@@ -1,0 +1,15 @@
+m:
+  dimension: laenge
+  si_faktor: 1
+
+mm:
+  dimension: laenge
+  si_faktor: 0.001
+
+m2:
+  dimension: flaeche
+  si_faktor: 1
+
+cm:
+  dimension: laenge
+  si_faktor: 0.01

@@ -1,0 +1,32 @@
+vorhalten:
+  kategorie: betrieb
+  synonyme:
+    - vorhalten
+    - bereithalten
+
+liefern:
+  kategorie: lieferung
+  synonyme:
+    - liefern
+    - anliefern
+
+montieren:
+  kategorie: montage
+  synonyme:
+    - montieren
+    - aufstellen
+    - befestigen
+
+herstellen:
+  kategorie: herstellung
+  synonyme:
+    - herstellen
+    - errichten
+    - ausführen
+
+erneuern:
+  kategorie: instandhaltung
+  synonyme:
+    - erneuern
+    - austauschen
+    - ersetzen
